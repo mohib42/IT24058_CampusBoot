@@ -232,4 +232,6 @@ After completing this project, the following concepts have been explored:
 - Implementing custom field validation.
 - Registering and invoking methods through annotation-based routing.
 - Understanding the foundational
- Screenshot 2026-11-27 231856.png
+ ## Project Execution Output
+
+![CampusBoot Project Output](Screenshot%202026-11-27%20231856.png)
