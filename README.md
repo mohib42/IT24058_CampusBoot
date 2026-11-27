@@ -232,8 +232,4 @@ After completing this project, the following concepts have been explored:
 - Implementing custom field validation.
 - Registering and invoking methods through annotation-based routing.
 - Understanding the foundational
-## Project Execution Output
-
-The following screenshot demonstrates the successful execution of the CampusBoot project, including component registration, dependency injection, validation, and routing.
-
-![CampusBoot Project Output](CampusBoot-output.png)
+ Screenshot 2026-11-27 231856.png
